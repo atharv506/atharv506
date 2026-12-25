@@ -1,4 +1,6 @@
-# Hi, I'm Atharv
+<p align="center">
+  <img src="assets/hero.svg" alt="Hi, I'm Atharv. Full-stack and AI developer." width="100%">
+</p>
 
 I build full-stack web apps and small AI tools, mostly with React, Node and Python. Right now I'm working on AI pipelines and on keeping AI agents safe when they act for people.
 
@@ -17,7 +19,3 @@ I build full-stack web apps and small AI tools, mostly with React, Node and Pyth
 - **Data:** MongoDB, PostgreSQL (Supabase), Prisma
 - **AI and ML:** scikit-learn, pandas, Gemini, Groq, LangChain
 - **Also:** Socket.IO, Docker, Git
-
-## Coursework on GitHub
-
-Image processing labs ([imagePro](https://github.com/atharv506/imagePro), [atharv_iplab](https://github.com/atharv506/atharv_iplab)) and data structures ([lab_dsa](https://github.com/atharv506/lab_dsa)).
