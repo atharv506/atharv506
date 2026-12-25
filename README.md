@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cyber.svg" alt="Atharv. Full-stack and AI developer." width="100%">
+  <img src="assets/cyber-drive.svg" alt="Atharv. Full-stack and AI developer." width="100%">
 </p>
 
 I build full-stack web apps and small AI tools, mostly with React, Node and Python. Right now I'm working on AI pipelines and on keeping AI agents safe when they act for people.
